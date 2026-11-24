@@ -37,6 +37,7 @@
 <li><a href="validation/MSP%20Operating%20Profit%20Reconciliation.xlsx">Excel operating profit reconciliation</a> uses XLOOKUP to match Power BI and Fabric Warehouse results by month. <strong>24 of 24 months match to the cent</strong>, totaling <strong>−$254,318.40</strong> in each source. The workbook opens without a Fabric connection.</li>
 <li><a href="model/semantic-model.png">Power BI model diagram</a>, <a href="model/relationships.html">relationship settings</a>, and <a href="model/dax-measures.html">DAX measures</a> show how the report handles date roles, client filters, and financial calculations.</li>
 <li><a href="data/msp-synthetic-source-data.zip">Synthetic source data</a> contains the 14 CSVs and a data dictionary with the purpose, keys, and columns for each file.</li>
+<li><a href="https://github.com/AdamKhemiri/adamkhemiri.github.io/blob/main/projects/msp-operations/validation/verify_source.py">Reproduce the headline figures in Python</a>. From the project folder, run <code>python validation/verify_source.py</code>. The check reads the published CSV archive and recalculates ticket volume, eligible and invoiced revenue, delivery cost, and both margin scenarios.</li>
 </ul>
 <h3>Fabric screenshots</h3>
 <p><strong>Contract source pipeline.</strong> Run history shows all three Copy activities succeeded for agreements, device snapshots, and invoice lines.</p>

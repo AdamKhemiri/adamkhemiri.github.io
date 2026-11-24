@@ -28,6 +28,7 @@ The fictional dataset covers November 2024 through October 2026 across **14 CSV 
 - [Excel operating profit reconciliation](validation/MSP%20Operating%20Profit%20Reconciliation.xlsx) uses XLOOKUP to match Power BI and Fabric Warehouse results by month. **24 of 24 months match to the cent**, totaling **−$254,318.40** in each source. The workbook opens without a Fabric connection.
 - [Power BI model diagram](model/semantic-model.png), [relationship settings](model/relationships.md), and [DAX measures](model/dax-measures.md) show how the report handles date roles, client filters, and financial calculations.
 - [Synthetic source data](data/msp-synthetic-source-data.zip) contains the 14 CSVs and a data dictionary with the purpose, keys, and columns for each file.
+- [Reproduce the headline figures](validation/verify_source.py) with Python 3. From this project folder run `python validation/verify_source.py`. The script uses the standard library and the published ZIP. It recomputes the distinct ticket count, eligible and invoiced revenue, fixed delivery cost, and both margins, then compares them with the report.
 
 ### Fabric screenshots
 

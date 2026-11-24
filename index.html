@@ -12,7 +12,7 @@
   <meta property="og:description" content="Explore my MSP operations, sales profitability, and airline loyalty case studies and Power BI reports.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://adamkhemiri.github.io/">
-  <meta property="og:image" content="https://adamkhemiri.github.io/img/sales-analysis.png">
+  <meta property="og:image" content="https://adamkhemiri.github.io/projects/msp-operations/contract-recovery.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -128,11 +128,6 @@
       font-weight: 800;
       letter-spacing: .1em;
       text-transform: uppercase;
-    }
-    .name {
-      margin-bottom: 12px;
-      color: #c4d4ed;
-      font-weight: 700;
     }
     h1 {
       margin-bottom: 20px;
@@ -453,17 +448,13 @@
 
     <header id="top" class="hero card">
       <div>
-        <p class="eyebrow">Data &amp; Business Intelligence Portfolio</p>
-        <p class="name">Adam Khemiri</p>
-
-        <h1>Data Analyst.<br>Power BI &amp; SQL.</h1>
-
-        <p class="role">Sales analysis, reporting, and business intelligence.</p>
+        <p class="eyebrow">Data Analyst · Business Intelligence</p>
+        <h1>Adam Khemiri</h1>
+        <p class="role">Sales and service operations analysis with SQL, Power BI, and Microsoft Fabric.</p>
 
         <p class="hero-copy">
-          I turn sales and operational data into reports people can use.
-          My experience spans PostgreSQL analysis, Power BI development,
-          source-data validation, and working directly with business users.
+          At Daily Experience, I investigated declining sales using five years of transactions.
+          I identified high-value unsold inventory, and the owner used my findings to revise purchasing priorities.
         </p>
 
         <ul class="tags" aria-label="Core skills">
@@ -472,11 +463,11 @@
           <li class="tag">SQL Server</li>
           <li class="tag">DAX</li>
           <li class="tag">Power Query</li>
-          <li class="tag">Data Modeling</li>
+          <li class="tag">Microsoft Fabric</li>
         </ul>
 
         <div class="actions">
-          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button primary" href="projects/msp-operations/index.html">Explore the Fabric case study</a>
           <a class="button" href="assets/Adam-Khemiri_Resume-Data-Analyst.pdf" target="_blank" rel="noopener noreferrer">View Résumé</a>
           <a class="button" href="https://www.linkedin.com/in/adam-khemiri/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a class="button" href="https://github.com/AdamKhemiri" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -487,20 +478,20 @@
         <h2 id="snapshot-title">At a glance</h2>
         <dl>
           <div>
-            <dt>Business experience</dt>
-            <dd>Sales analysis at Daily Experience and a BI internship at Your Team In Tunisia.</dd>
+            <dt>Featured analysis</dt>
+            <dd>I identified $28,860 in underbilling for a simulated IT services provider by comparing eligible devices with invoices and contract rates.</dd>
           </div>
           <div>
-            <dt>Selected work</dt>
-            <dd>MSP operations, sales profitability, and airline loyalty analysis, with Power BI reports and documented findings.</dd>
+            <dt>Evidence</dt>
+            <dd><a href="projects/msp-operations/sql/managed_billing_reconciliation.sql">Billing reconciliation SQL</a> · <a href="projects/msp-operations/validation/MSP%20Operating%20Profit%20Reconciliation.xlsx">24-month Excel reconciliation</a></dd>
           </div>
           <div>
             <dt>Credentials</dt>
-            <dd>Microsoft PL-300 certified. Bachelor's degree in Management Information Systems / Business Computing.</dd>
+            <dd>Microsoft Certified in Power BI (PL-300) and Fabric Analytics Engineering (DP-600).</dd>
           </div>
           <div>
             <dt>Location</dt>
-            <dd>Tulsa, Oklahoma. Authorized to work in the U.S. Open to Tulsa, Oklahoma City, and remote U.S. roles.</dd>
+            <dd>Tulsa, Oklahoma. Authorized to work in the U.S. and open to relocation.</dd>
           </div>
         </dl>
       </aside>
@@ -509,11 +500,7 @@
     <main id="main">
       <section id="projects" aria-labelledby="projects-title">
         <div class="section-heading">
-          <p class="eyebrow">Featured work</p>
-          <h2 id="projects-title">From business questions to findings</h2>
-          <p>
-            Three case studies covering service operations, sales profitability, and customer activity.
-          </p>
+          <h2 id="projects-title">Selected analytics projects</h2>
         </div>
 
         <div class="grid">
@@ -589,7 +576,7 @@
               </p>
 
               <details>
-                <summary>Interpretation &amp; next step</summary><p>Investigate Enterprise’s product mix, prices, discounts, and cost of goods before changing pricing. Profit here means net sales minus cost of goods. The case study includes the supporting comparisons and validation notes.</p>
+                <summary>Interpretation &amp; next step</summary><p>Investigate Enterprise’s product mix, discounts, and cost of goods before changing prices. A separate comparison of September–December in both years showed 36.9% growth in sales and 40.1% growth in gross profit.</p>
               </details>
 
               <ul class="tags" aria-label="Sales project tools">
@@ -632,7 +619,7 @@
               </p>
 
               <details>
-                <summary>Interpretation &amp; next step</summary><p>Examine the customer groups behind the summer peak to inform seasonal loyalty communications. Growth is calculated from annual totals; it does not establish promotion impact. Tier reconciliation and membership definitions are documented in the case study.</p>
+                <summary>Which flights appear in the tier chart?</summary><p>The overall card includes 508,808 flights. The tier chart shows 467,859 because it filters to the six highest-volume provinces. Joining the source files and applying that filter reproduces each tier. The year-to-year increase alone cannot establish a promotion effect.</p>
               </details>
 
               <ul class="tags" aria-label="Airline project tools">
@@ -657,12 +644,7 @@
 
       <section id="experience" aria-labelledby="experience-title">
         <div class="section-heading">
-          <p class="eyebrow">Relevant experience</p>
-          <h2 id="experience-title">Analysis grounded in business needs</h2>
-          <p>
-            Experience preparing data, investigating business questions,
-            validating reports, and communicating findings.
-          </p>
+          <h2 id="experience-title">Professional experience</h2>
         </div>
 
         <div class="grid">
@@ -685,18 +667,19 @@
           </article>
 
           <article class="experience-card card">
-            <p class="eyebrow">January–May 2023 · Tunis</p>
-            <h3>BI Intern · Your Team In Tunisia</h3>
+            <p class="eyebrow">January–May 2023 · Hammamet, Tunisia</p>
+            <h3>BI Intern · Your Team in Tunisia</h3>
 
             <p>
-              Prepared reporting datasets with Talend, SQL, and Power Query,
-              then built Power BI reports for business analysis.
+              For my bachelor’s capstone, I transformed sales and purchasing records from Odoo ERP
+              with Talend and built a dimensional model in SQL for Power BI.
             </p>
 
             <ul>
               <li>Wrote SQL queries using joins, filters, and aggregations to prepare KPI datasets.</li>
               <li>Built reports with model relationships, DAX measures, KPI visuals, slicers, and drill-through pages.</li>
               <li>Validated outputs against source data by checking row counts, missing values, duplicate records, and mismatched joins.</li>
+              <li>Built a Symfony portal where users could access and manage the dashboards.</li>
             </ul>
           </article>
         </div>
@@ -708,30 +691,24 @@
             IT Support Technician, Contract · BlaBlaCar · Paris · January–March 2024
           </p>
           <p>
-            Investigated user access and application issues, validated configurations,
-            and documented checks, business impact, and resolutions. This work
-            strengthened my requirements clarification, troubleshooting, and
-            communication with business users.
+            At Xceltek, I closed about 50 tickets a week for healthcare and business clients, tracked
+            service-level agreements in ConnectWise, and responded to office-wide outages on call.
+            That experience informed the service-demand and response-time measures in my independent MSP project.
           </p>
         </article>
       </section>
 
       <section id="skills" aria-labelledby="skills-title">
         <div class="section-heading">
-          <p class="eyebrow">Technical skills</p>
-          <h2 id="skills-title">Tools behind the analysis</h2>
-          <p>
-            Preparing data, building reporting models, and checking that
-            results are reliable.
-          </p>
+          <h2 id="skills-title">Technical skills</h2>
         </div>
 
         <div class="grid">
           <article class="skill-card card">
             <h3>SQL &amp; Data Preparation</h3>
             <p>
-              Querying and transforming data with joins, CTEs, window functions,
-              filters, and aggregations.
+              I used PostgreSQL for sales analysis and T-SQL to consolidate service tickets.
+              My Fabric pipeline loaded 14 CSVs into a warehouse using Data Factory and Dataflow Gen2.
             </p>
             <ul class="tags">
               <li class="tag">PostgreSQL</li>
@@ -744,8 +721,8 @@
           <article class="skill-card card">
             <h3>Power BI &amp; Modeling</h3>
             <p>
-              Building semantic models, reusable measures, and interactive
-              reports with clear navigation.
+              I built star schemas for sales and loyalty reporting, wrote DAX measures,
+              and used a Direct Lake semantic model for service operations.
             </p>
             <ul class="tags">
               <li class="tag">Power BI</li>
@@ -788,31 +765,24 @@
 
       <section id="credentials" aria-labelledby="credentials-title">
         <div class="section-heading">
-          <p class="eyebrow">Credentials</p>
-          <h2 id="credentials-title">Education &amp; continued learning</h2>
+          <h2 id="credentials-title">Certifications and education</h2>
         </div>
 
         <div class="credentials-grid">
           <article class="credential card">
-            <p class="eyebrow">Certification earned</p>
-            <h3>Microsoft Power BI Data Analyst Associate</h3>
-            <p>PL-300 certification covering data preparation, modeling, visualization, and analysis in Power BI.</p>
+            <p class="eyebrow">PL-300 · Earned 2025 · Renewed</p>
+            <h3>Microsoft Certified: Power BI Data Analyst Associate</h3>
           </article>
 
           <article class="credential card">
-            <p class="eyebrow">Bachelor's degree</p>
-            <h3>Management Information Systems / Business Computing</h3>
-            <p>ITBS · Nabeul, Tunisia</p>
+            <p class="eyebrow">DP-600 · Earned 2026</p>
+            <h3>Microsoft Certified: Fabric Analytics Engineer Associate</h3>
           </article>
 
           <article class="credential card">
-            <p class="eyebrow">Completed training</p>
-            <h3>Power BI, DAX &amp; SQL</h3>
-            <p>
-              Microsoft Power BI Data Analyst Professional Certificate,
-              Advanced DAX, SQL for Data Analysis, and Microsoft Fabric
-              Analytics Engineer training.
-            </p>
+            <p class="eyebrow">Bachelor’s degree · 2023</p>
+            <h3>Business Computing</h3>
+            <p>Management Information Systems · IT Business School, Nabeul, Tunisia</p>
           </article>
         </div>
       </section>
